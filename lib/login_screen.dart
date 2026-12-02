@@ -77,11 +77,13 @@ class _LoginScreenState extends State<LoginScreen> {
                   print("Password : ${passwordController.text}");
 
                   if(usernameController.text == "test" && passwordController.text == "123"){
-                    Navigator.push(
-                        context, MaterialPageRoute(
-                        builder: (context) => WelcomeScreen()
-                    )
-                    );
+                    // Navigator.push(
+                    //     context, MaterialPageRoute(
+                    //     builder: (context) => WelcomeScreen()
+                    // )
+                    // ); calling screen by navigator push
+
+                    Navigator.of(context).pushNamed('/welcome'); // navigator with routes
                   }
                 },
                 style: ElevatedButton.styleFrom(

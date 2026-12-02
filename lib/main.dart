@@ -19,6 +19,10 @@ class MyApp extends StatelessWidget {
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
       home: LoginScreen(),
+      routes: <String, WidgetBuilder>{ //adding routes in main dart
+        '/login': (BuildContext context) => const LoginScreen(),
+        '/welcome': (BuildContext context) => const WelcomeScreen(),
+      },
     );
   }
 }
